@@ -57,3 +57,9 @@ export const CALENDAR_URL =
 
 // Countdown target: 17 Jan 2027, 5:00 PM India time
 export const EVENT_START = new Date('2027-01-17T17:00:00+05:30')
+
+// Background song (YouTube), starts from 0:42 when the guest opens the card
+export const music = {
+  youtubeId: 'jv1gTSRawck',
+  startSeconds: 42,
+}
