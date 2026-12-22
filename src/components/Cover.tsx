@@ -21,11 +21,11 @@ export default function Cover({ onOpen }: { onOpen: () => void }) {
           Wedding Reception
         </p>
         <p className="mt-6 font-serif text-[31px] font-medium uppercase leading-none tracking-[0.1em] text-gold">
-          {hero.bride}
+          {hero.groom}
         </p>
         <span className="my-2 block font-venue text-[22px] text-golddeep">{hero.joiner}</span>
         <p className="font-serif text-[31px] font-medium uppercase leading-none tracking-[0.1em] text-gold">
-          {hero.groom}
+          {hero.bride}
         </p>
 
         <div className="mt-8"><Sprig /></div>

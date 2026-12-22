@@ -29,19 +29,19 @@ export default function Message() {
         </div>
 
         <h2 className="mt-8 font-serif text-[21px] font-medium uppercase leading-8 tracking-[0.08em] text-gold">
-          {message.bride}
+          {message.groom}
         </h2>
         <p className="mt-1 font-sans text-[10px] font-medium uppercase leading-5 tracking-[0.12em] text-ink">
-          {message.brideParents}
+          {message.groomParents}
         </p>
 
         <span aria-hidden="true" className="my-3 block font-venue text-[20px] text-golddeep">and</span>
 
         <h2 className="font-serif text-[21px] font-medium uppercase leading-8 tracking-[0.08em] text-gold">
-          {message.groom}
+          {message.bride}
         </h2>
         <p className="mt-1 font-sans text-[10px] font-medium uppercase leading-5 tracking-[0.12em] text-ink">
-          {message.groomParents}
+          {message.brideParents}
         </p>
       </div>
     </section>

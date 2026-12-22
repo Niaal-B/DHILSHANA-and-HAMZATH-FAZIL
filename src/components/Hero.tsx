@@ -42,7 +42,7 @@ export default function Hero() {
           {...anim(1)}
           className="mt-6 font-serif text-[31px] font-medium uppercase leading-none tracking-[0.1em] text-gold"
         >
-          {hero.bride}
+          {hero.groom}
         </motion.h1>
         <motion.span
           {...anim(2)}
@@ -55,7 +55,7 @@ export default function Hero() {
           {...anim(3)}
           className="font-serif text-[31px] font-medium uppercase leading-[1.1] tracking-[0.1em] text-gold"
         >
-          {hero.groom}
+          {hero.bride}
         </motion.h2>
 
         <motion.p

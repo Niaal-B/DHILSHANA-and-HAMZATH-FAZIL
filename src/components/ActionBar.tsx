@@ -4,7 +4,7 @@ import { CALENDAR_URL, MAP_URL } from '../data'
 type Action = { label: string; Icon: LucideIcon; href?: string; onClick?: () => void; pressed?: boolean }
 
 async function share() {
-  const data = { title: 'Dhilshana & Hamzath Fazil · Wedding Reception', url: window.location.href }
+  const data = { title: 'Hamzath Fazil & Dhilshana · Wedding Reception', url: window.location.href }
   try {
     if (navigator.share) await navigator.share(data)
     else {
